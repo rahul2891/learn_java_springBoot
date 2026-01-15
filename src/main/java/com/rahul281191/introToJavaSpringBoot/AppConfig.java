@@ -1,0 +1,16 @@
+package com.rahul281191.introToJavaSpringBoot;
+
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Scope;
+
+@Configuration
+public class AppConfig {
+
+    @Bean
+    @Scope("request")
+    public PaymentService paymentService() {
+        return new PaymentService();
+    }
+}
